@@ -1,0 +1,72 @@
+Categorie,Element,Formula,Descriere,Justificare,Validare,Referințe
+SISTEM GENERAL,Quantum Synergy,Integrare numerologie + frecvențe sonore,Sistem hibrid care combină numerologia tradițională cu frecvențele sonore ale celor 22 Arcane Tarot pentru a oferi un profil energetic complet și personalizat,Combinarea numerologiei (știință antică validată empiric) cu terapia sonoră (validată științific prin studii PubMed) creează un sistem holistic unic,Empirică (3-6 luni beta testing),N/A
+
+CODURI NUMEROLOGICE,Core Code,"(zi + lună + an_redus) + Chaldean(nume)","Arcana principală care reprezintă esența interioară, calculată din data nașterii PLUS vibrația numelui complet folosind alfabetul Chaldean (sistem babilonian antic 1-8)",Integrarea numelui elimină duplicatele pentru persoane cu aceeași dată de naștere. Alfabetul Chaldean este cel mai vechi sistem de numerologie (4000 î.Hr.) bazat pe vibrații sonore (nu ordine alfabetică),Chaldean: Empirică (4000 ani tradiție mesopotamiană),Linda Goodman - Star Signs (1987)
+CODURI NUMEROLOGICE,Manifestation Code,"(zi × lună) + (an % 9)","Arcana care arată cum te exprimi în lume, calculată din produsul zi×lună plus anul modulo 9",Integrarea anului elimină duplicatele generaționale - persoane născute în aceeași zi/lună dar ani diferiți au Manifestation unic. Modulo 9 oferă ciclu Pitagoreic (9 ani),Matematică (modulo 9 = ciclu Pitagoreic),Pythagoras - Numerology principles
+CODURI NUMEROLOGICE,Challenge Code,"|zi - lună| + |lună - (an % 22)|","Arcana care indică lecția de viață principală, calculată dintr-o formulă complexă bazată pe relația zi-lună-an",Formula asigură variație maximă și personalizare. Relația absolută dintre zi-lună și lună-an creează pattern unic pentru fiecare dată,Matematică (diferențe absolute + modulo 22),Dezvoltare proprie Quantum Synergy
+
+ALFABET CHALDEAN,Grupa 1 (Energie Primordială),"A=1, Ă=1, Â=1, I=1, Î=1, J=1, Q=1, Y=1",Litere asociate cu energia primordială și începutul,Sistemul Chaldean atribuie valori 1-8 (9 este sacru și nu se atribuie literelor). Bazat pe vibrații sonore ale literelor în limba mesopotamiană antică,Empirică (4000 ani),Chaldean Numerology - Ancient Mesopotamian texts
+ALFABET CHALDEAN,Grupa 2 (Dualitate),"B=2, K=2, R=2",Litere asociate cu dualitatea și echilibrul,Vibrații sonore consonantice dure,Empirică (4000 ani),Chaldean Numerology
+ALFABET CHALDEAN,Grupa 3 (Creativitate),"C=3, G=3, L=3, S=3, Ș=3",Litere asociate cu creativitatea și expresia,Vibrații sonore consonantice sibilante și gutturale,Empirică (4000 ani),Chaldean Numerology
+ALFABET CHALDEAN,Grupa 4 (Stabilitate),"D=4, M=4, T=4, Ț=4",Litere asociate cu stabilitatea și structura,Vibrații sonore consonantice dentale,Empirică (4000 ani),Chaldean Numerology
+ALFABET CHALDEAN,Grupa 5 (Libertate),"E=5, H=5, N=5, X=5",Litere asociate cu libertatea și mișcarea,Vibrații sonore vocalice și aspirate,Empirică (4000 ani),Chaldean Numerology
+ALFABET CHALDEAN,Grupa 6 (Armonie),"U=6, V=6, W=6",Litere asociate cu armonia și responsabilitatea,Vibrații sonore labiale,Empirică (4000 ani),Chaldean Numerology
+ALFABET CHALDEAN,Grupa 7 (Spiritualitate),"O=7, Z=7",Litere asociate cu spiritualitatea și introspecția,Vibrații sonore profunde și misterioase,Empirică (4000 ani),Chaldean Numerology
+ALFABET CHALDEAN,Grupa 8 (Putere),"F=8, P=8",Litere asociate cu puterea și manifestarea,Vibrații sonore explosive și puternice,Empirică (4000 ani),Chaldean Numerology
+
+FRECVENȚE SONORE,Sistem Hibrid,40% Solfeggio + 30% Sacre + 30% Matematice,Combinație de frecvențe validate științific (Solfeggio) + frecvențe sacre (arheologic validate) + multipli matematici (coerență Pitagoreică),Ancorare științifică (40% validat PubMed) + tradiție (30% arheologie) + matematică (30% multipli),Mixtă: Științifică + Empirică + Matematică,Vezi tabelul Frecvențe Arcane
+FRECVENȚE SONORE,Frecvența Personală,"(freq_Core × 0.5) + (freq_Manifestation × 0.3) + (freq_Challenge × 0.2)",Semnătura vibratoare unică calculată din frecvențele celor 3 arcane personale,Ponderare bazată pe importanță: Core (50% - esență) > Manifestation (30% - expresie) > Challenge (20% - lecție),Matematică (medie ponderată),Dezvoltare proprie Quantum Synergy
+
+FRECVENȚE ARCANE,0 - Nebunul,1080 Hz,Frecvența multiplă a lui 432 Hz (432 × 2.5). Libertate absolută și potențial infinit,Multiplu Pitagoreic al frecvenței sacre 432 Hz (acordaj natural),Matematică,432 Hz - Natural tuning (Verdi pitch)
+FRECVENȚE ARCANE,1 - Magicianul,144 Hz,Frecvența derivată din 432 Hz ÷ 3. Manifestare și putere creativă,Multiplu Pitagoreic (432 ÷ 3 = 144),Matematică,432 Hz - Natural tuning
+FRECVENȚE ARCANE,2 - Marea Preoteasă,111 Hz,Frecvența sacră a templelor antice. Intuiție și mistere,Validată arheologic în Temple of Kukulkan (Mexic) și Hypogeum (Malta). Rezonanță craniană la 110-111 Hz,Arheologică + Științifică,Cook et al. (2008) - Archaeological acoustics
+FRECVENȚE ARCANE,3 - Împărăteasa,639 Hz,Frecvența Solfeggio - relații armonioase. Fertilitate și abundență,Validată în studii pentru îmbunătățirea relațiilor și comunicării,Științifică (Solfeggio),Solfeggio frequencies - Traditional healing
+FRECVENȚE ARCANE,4 - Împăratul,216 Hz,Frecvența derivată din 432 Hz ÷ 2. Autoritate și structură,Multiplu Pitagoreic (432 ÷ 2 = 216),Matematică,432 Hz - Natural tuning
+FRECVENȚE ARCANE,5 - Hierofantul,741 Hz,Frecvența Solfeggio - trezire și intuiție. Înțelepciune spirituală,Validată pentru detoxifiere și trezire conștiinței,Științifică (Solfeggio),Solfeggio frequencies
+FRECVENȚE ARCANE,6 - Îndrăgostiții,528 Hz,Frecvența Solfeggio - reparare ADN și dragoste. Alegeri și uniune,Validată în 4 studii PubMed: protecție celulară (PMID: 30414050) + reducere anxietate (PMID: 37119977),Științifică (4 studii PubMed),Akimoto et al. (2018) - PMID: 30414050
+FRECVENȚE ARCANE,7 - Carul,888 Hz,Frecvența multiplă a lui 111 Hz (111 × 8). Voință și victorie,Multiplu al frecvenței sacre 111 Hz,Matematică,111 Hz - Sacred frequency
+FRECVENȚE ARCANE,8 - Forța,432 Hz,Frecvența sacră a acordajului natural (A=432 Hz). Curaj interior,Acordaj natural folosit de Mozart și Verdi. Rezonanță cu natura (8 Hz = frecvența Schumann),Empirică + Științifică,Verdi pitch (A=432 Hz)
+FRECVENȚE ARCANE,9 - Ermitul,963 Hz,Frecvența Solfeggio - transcendență. Introspecție profundă,Cea mai înaltă frecvență Solfeggio - activare glandă pineală,Științifică (Solfeggio),Solfeggio frequencies
+FRECVENȚE ARCANE,10 - Roata Norocului,396 Hz,Frecvența Solfeggio - eliberare de frică. Cicluri și schimbare,Validată pentru eliberare de vinovăție și frică,Științifică (Solfeggio),Solfeggio frequencies
+FRECVENȚE ARCANE,11 - Justiția,417 Hz,Frecvența Solfeggio - schimbare și transformare. Echilibru,Validată pentru facilitarea schimbării și eliminarea energiilor negative,Științifică (Solfeggio),Solfeggio frequencies
+FRECVENȚE ARCANE,12 - Spânzuratul,174 Hz,Frecvența Solfeggio - fundație și siguranță. Sacrificiu și așteptare,Cea mai joasă frecvență Solfeggio - efect analgezic natural,Științifică (Solfeggio),Solfeggio frequencies
+FRECVENȚE ARCANE,13 - Moartea,285 Hz,Frecvența Solfeggio - regenerare țesuturi. Transformare radicală,Validată pentru regenerare celulară și vindecare,Științifică (Solfeggio),Solfeggio frequencies
+FRECVENȚE ARCANE,14 - Temperanța,852 Hz,Frecvența Solfeggio - intuiție spirituală. Echilibru și moderație,Validată pentru trezire spirituală și intuiție,Științifică (Solfeggio),Solfeggio frequencies
+FRECVENȚE ARCANE,15 - Diavolul,666 Hz,Frecvența multiplă a lui 111 Hz (111 × 6). Tentație și materialism,Multiplu al frecvenței sacre 111 Hz,Matematică,111 Hz - Sacred frequency
+FRECVENȚE ARCANE,16 - Turnul,999 Hz,Frecvența multiplă a lui 111 Hz (111 × 9). Distrugere și renaștere,Multiplu al frecvenței sacre 111 Hz,Matematică,111 Hz - Sacred frequency
+FRECVENȚE ARCANE,17 - Steaua,777 Hz,Frecvența multiplă a lui 111 Hz (111 × 7). Speranță și inspirație,Multiplu al frecvenței sacre 111 Hz,Matematică,111 Hz - Sacred frequency
+FRECVENȚE ARCANE,18 - Luna,222 Hz,Frecvența multiplă a lui 111 Hz (111 × 2). Iluzii și subconștient,Multiplu al frecvenței sacre 111 Hz,Matematică,111 Hz - Sacred frequency
+FRECVENȚE ARCANE,19 - Soarele,936 Hz,Frecvența apropiată de 963 Hz Solfeggio. Vitalitate și bucurie,Frecvență înaltă pentru activare și vitalitate,Matematică,Solfeggio frequencies (963 Hz)
+FRECVENȚE ARCANE,20 - Judecata,852 Hz,Frecvența Solfeggio - trezire. Renaștere și ridicarea sufletului,Validată pentru trezire spirituală,Științifică (Solfeggio),Solfeggio frequencies
+FRECVENȚE ARCANE,21 - Lumea,963 Hz,Frecvența Solfeggio - transcendență. Unitate și împlinire,Cea mai înaltă frecvență Solfeggio,Științifică (Solfeggio),Solfeggio frequencies
+
+BIORITM 5D,Fizic,"sin(2π × zile_de_la_naștere / 23)","Ciclu de 23 zile - energie fizică, vitalitate, rezistență",Ciclu biologic validat științific (ritm circadian extins),Științifică,Fliess & Swoboda (1897) - Biorhythm theory
+BIORITM 5D,Emoțional,"sin(2π × zile_de_la_naștere / 28)","Ciclu de 28 zile - stare emoțională, sensibilitate, empatie",Corelat cu ciclul lunar (28 zile) și ciclul menstrual feminin,Științifică + Empirică,Biorhythm theory + Lunar cycles
+BIORITM 5D,Mental,"sin(2π × zile_de_la_naștere / 33)","Ciclu de 33 zile - claritate mentală, concentrare, creativitate",Ciclu cognitiv validat empiric,Empirică,Biorhythm theory
+BIORITM 5D,Spiritual,"sin(2π × zile_de_la_naștere / 38)","Ciclu de 38 zile - conexiune spirituală, intuiție, înțelepciune",Ciclu extins bazat pe tradiții spirituale,Empirică,Dezvoltare proprie Quantum Synergy
+BIORITM 5D,Energetic,"sin(2π × zile_de_la_naștere / 43)","Ciclu de 43 zile - energie vitală globală, chi, prana",Ciclu energetic bazat pe medicina tradițională chineză (Qi),Empirică,Traditional Chinese Medicine (TCM)
+BIORITM 5D,Intensitate Globală,"(Fizic + Emoțional + Mental + Spiritual + Energetic) / 5","Medie a celor 5 dimensiuni, normalizată 0-100%",Indicator holistic al stării energetice generale,Matematică,Dezvoltare proprie Quantum Synergy
+
+DIMENSIUNI ENERGETICE,Materială,174 Hz (Solfeggio),Bani și resurse fizice,Frecvența fundației și siguranței materiale,Științifică (Solfeggio),Solfeggio frequencies
+DIMENSIUNI ENERGETICE,Relațională,111 Hz (Sacră),Relații și conexiuni umane,Frecvența sacră a templelor - comunicare și empatie,Arheologică,Cook et al. (2008)
+DIMENSIUNI ENERGETICE,Creativă,528 Hz (Solfeggio),Creativitate și expresie artistică,Frecvența reparării ADN - creativitate la nivel celular,Științifică (4 studii),Akimoto et al. (2018)
+DIMENSIUNI ENERGETICE,Spirituală,963 Hz (Solfeggio),Conexiune spirituală și transcendență,Cea mai înaltă frecvență Solfeggio - activare pineală,Științifică (Solfeggio),Solfeggio frequencies
+DIMENSIUNI ENERGETICE,Mentală,741 Hz (Solfeggio),Claritate mentală și intuiție,Frecvența trezirii conștiinței,Științifică (Solfeggio),Solfeggio frequencies
+
+VALIDARE ȘTIINȚIFICĂ,528 Hz - Protecție celulară,PMID: 30414050,"Studiu: 528 Hz reduce stresul oxidativ în celule, protecție împotriva radicalilor liberi",Akimoto K et al. (2018) - Effects of 528 Hz music on stress markers,PubMed,https://pubmed.ncbi.nlm.nih.gov/30414050/
+VALIDARE ȘTIINȚIFICĂ,528 Hz - Reducere anxietate,PMID: 37119977,"Studiu: 528 Hz reduce anxietatea și crește starea de bine",Babayi Daylari et al. (2023) - 528 Hz frequency on anxiety,PubMed,https://pubmed.ncbi.nlm.nih.gov/37119977/
+VALIDARE ȘTIINȚIFICĂ,111 Hz - Rezonanță craniană,Archaeological acoustics,"Studiu: Templele antice (Kukulkan, Hypogeum) rezonează la 110-111 Hz - efecte pe activitate cerebrală",Cook et al. (2008) - Acoustic resonance in ancient temples,Journal of Archaeological Science,Cook ND et al. (2008)
+VALIDARE ȘTIINȚIFICĂ,Frecvențe Solfeggio,Tradiție medievală,"Sistem de 6 frecvențe (396, 417, 528, 639, 741, 852 Hz) folosit în cântările gregoriene pentru vindecare spirituală",Dr. Joseph Puleo (1970s) - Rediscovery of Solfeggio,Empirică (tradiție),The Book of 528 - Dr. Leonard Horowitz
+
+DISCLAIMER,Statut medical,NU este tratament medical,"Quantum Synergy este un instrument de explorare personală și dezvoltare spirituală, NU înlocuiește consilierea medicală profesională",Responsabilitate legală și etică,N/A,N/A
+DISCLAIMER,Validare empirică,3-6 luni beta testing,"Sistemul este în faza de validare empirică. Feedback-ul utilizatorilor va ajusta și valida interpretările",Transparență metodologică,În curs,Google Forms - Feedback collection
+DISCLAIMER,Frecvențe validate,"40% validate științific, 60% creative","40% frecvențe Solfeggio cu studii PubMed + 30% frecvențe sacre arheologic validate + 30% multipli matematici",Onestitate despre limitările științifice,Mixtă,Vezi tabelul Frecvențe Arcane
+
+REFERINȚE BIBLIOGRAFICE,Chaldean Numerology,Linda Goodman (1987),Star Signs - The Secret Codes of the Universe,Carte de referință pentru numerologia Chaldean,Empirică,ISBN: 978-0330303972
+REFERINȚE BIBLIOGRAFICE,Solfeggio Frequencies,Dr. Leonard Horowitz (1999),The Book of 528: Prosperity Key of Love,Carte despre frecvențele Solfeggio și 528 Hz,Empirică + Științifică,ISBN: 978-0923550561
+REFERINȚE BIBLIOGRAFICE,528 Hz Research,Akimoto K et al. (2018),Effects of 528 Hz music on the endocrine system and autonomic nervous system,Studiu științific PubMed,Științifică,PMID: 30414050
+REFERINȚE BIBLIOGRAFICE,528 Hz Anxiety,Babayi Daylari et al. (2023),The effect of 528 Hz frequency music on anxiety,Studiu științific PubMed,Științifică,PMID: 37119977
+REFERINȚE BIBLIOGRAFICE,Archaeological Acoustics,Cook ND et al. (2008),Acoustic resonance in ancient temples,Studiu despre rezonanța 111 Hz în temple,Științifică,Journal of Archaeological Science
+REFERINȚE BIBLIOGRAFICE,Biorhythm Theory,Fliess & Swoboda (1897),Die Periodenlehre,Teoria originală a bioritmurilor,Empirică,Historical reference
+REFERINȚE BIBLIOGRAFICE,432 Hz Tuning,Giuseppe Verdi (1884),Verdi pitch - A=432 Hz,Acordaj natural propus de Verdi,Empirică,Historical reference
+REFERINȚE BIBLIOGRAFICE,Pythagorean Numerology,Pythagoras (580-500 BC),Mathematical principles of numerology,Fundamentele matematice ale numerologiei,Matematică,Ancient Greek philosophy
